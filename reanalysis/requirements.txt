@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+imbalanced-learn==0.14.2
+matplotlib>=3.9
+tensorflow==2.19.0
+pyserial>=3.5          # device_benchmark/run_benchmark.py only

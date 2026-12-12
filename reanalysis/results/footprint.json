@@ -1,0 +1,27 @@
+{
+ "fqbn": "esp32:esp32:esp32s3",
+ "with_model": {
+  "flash_bytes": 340195,
+  "static_ram_bytes": 30328,
+  "lines": [
+   "Sketch uses 340195 bytes (25%) of program storage space. Maximum is 1310720 bytes.",
+   "Global variables use 30328 bytes (9%) of dynamic memory, leaving 297352 bytes for local variables. Maximum is 327680 bytes."
+  ]
+ },
+ "without_model": {
+  "flash_bytes": 275111,
+  "static_ram_bytes": 21760,
+  "lines": [
+   "Sketch uses 275111 bytes (20%) of program storage space. Maximum is 1310720 bytes.",
+   "Global variables use 21760 bytes (6%) of dynamic memory, leaving 305920 bytes for local variables. Maximum is 327680 bytes."
+  ]
+ },
+ "flash_increase_kB": 63.55859375,
+ "ram_increase_kB": 8.3671875,
+ "arena_bytes": 8192,
+ "model_bytes": 3928,
+ "cores": [
+  "esp32:esp32 3.3.13    4.0.0  esp32"
+ ],
+ "note": "compile-time sizes; latency and arena use measured on a board: results/device_benchmark.json"
+}

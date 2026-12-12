@@ -79,6 +79,7 @@ AEROSENSE/
 │   ├── AeroSense_Recording_Firmware/ # Version that recorded the dataset
 │   └── sensor_calibration/   # Sensor calibration sketch
 ├── models/                   # Trained artifacts (.pkl / .h5)
+├── reanalysis/               # Leakage-free re-analysis of the recorded data, serial log, benchmark
 ├── data/
 │   └── Sensor_Dataset.csv    # Dataset, 24,269 rows (see Data notes)
 ├── docs/
@@ -168,6 +169,9 @@ air-quality classes**: `Good`, `Moderate`, `Unhealthy for Sensitive Groups`,
   gas scores), so it is a function of the input columns.
 - The metrics images above were computed with random train/test splits of the full file, including the synthetic
   rows, and overstate the performance on new data.
+- [`reanalysis/`](reanalysis/) contains a leakage-free evaluation of the recorded rows (blocked cross-validation
+  against persistence), the original serial log of the recording, the checks that link it to the dataset and the
+  firmware, and an on-device benchmark of an int8 network on the ESP32-S3.
 
 ## 📄 Documentation
 
