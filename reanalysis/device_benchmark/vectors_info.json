@@ -1,0 +1,23 @@
+{
+ "tensorflow": "2.19.0",
+ "n_windows_all": 7745,
+ "n_selected": 256,
+ "selected_per_target_class": {
+  "Good": 226,
+  "Moderate": 3,
+  "USG": 1,
+  "Unhealthy": 2,
+  "Very Unhealthy": 1,
+  "Hazardous": 23
+ },
+ "input_scale": 0.05096334218978882,
+ "input_zero_point": 14,
+ "host_int8_accuracy_vs_target_all_windows (trained on all windows)": 0.6883150419625564,
+ "max_standardization_diff_sd": 0.0,
+ "host_default_vs_reference_kernels_all_windows": {
+  "outputs_identical": 0.9452550032278889,
+  "max_abs_output_diff": 4,
+  "class_agree": 0.9989670755326017
+ },
+ "selected_default_vs_reference_outputs_identical": 242
+}

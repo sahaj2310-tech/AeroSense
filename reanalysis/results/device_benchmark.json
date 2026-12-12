@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-13",
+ "fqbn": "esp32:esp32:esp32s3",
+ "port": "COM3",
+ "usb": "10C4:EA60 Silicon Labs CP210x USB to UART Bridge (COM3)",
+ "cores": [
+  "esp32:esp32 3.3.13    4.0.0  esp32"
+ ],
+ "compile": [
+  "Sketch uses 600219 bytes (45%) of program storage space. Maximum is 1310720 bytes.",
+  "Global variables use 61048 bytes (18%) of dynamic memory, leaving 266632 bytes for local variables. Maximum is 327680 bytes."
+ ],
+ "device": {
+  "chip": "ESP32-S3 rev 2",
+  "cpu_mhz": 240,
+  "flash_chip_bytes": 16777216,
+  "psram_bytes": 0,
+  "sdk": "v5.5.6-436-ga45de8ccca1",
+  "arduino_core": "3.3.13",
+  "n_vectors": 256,
+  "timed_passes": 10,
+  "arena_bytes": 8192,
+  "arena_used_bytes": 3180,
+  "allocate_tensors_us": 854.4,
+  "input_scale": 0.0509633422,
+  "input_zero_point": 14,
+  "kernel_outputs_identical": 242,
+  "kernel_max_abs_output_diff": 2,
+  "kernel_class_agree": 256,
+  "refkernel_outputs_identical": 256,
+  "refkernel_max_abs_output_diff": 0,
+  "refkernel_class_agree": 256,
+  "device_inputs_identical": 256,
+  "device_inputs_max_abs_diff": 0,
+  "device_path_class_agree": 256,
+  "class_equals_target": 166,
+  "heap_total": 357096,
+  "heap_free_before_model": 318152,
+  "heap_free_after": 317936,
+  "heap_min_free": 312800,
+  "heap_largest_block": 262132,
+  "internal_free": 317936,
+  "loop_stack_bytes": 8192,
+  "stack_hwm_before": 5568,
+  "stack_hwm_after": 4100,
+  "invoke_us": {
+   "min": 383.5,
+   "median": 385.72,
+   "mean": 387.05,
+   "p99": 407.33,
+   "max": 413.69,
+   "n": 2560
+  },
+  "features_quantize_us": {
+   "min": 77.3,
+   "median": 78.26,
+   "mean": 78.75,
+   "p99": 84.59,
+   "max": 90.02,
+   "n": 2560
+  },
+  "window_to_class_us": {
+   "min": 461.05,
+   "median": 466.44,
+   "mean": 466.0,
+   "p99": 485.56,
+   "max": 492.15,
+   "n": 2560
+  }
+ },
+ "vectors": {
+  "tensorflow": "2.19.0",
+  "n_windows_all": 7745,
+  "n_selected": 256,
+  "selected_per_target_class": {
+   "Good": 226,
+   "Moderate": 3,
+   "USG": 1,
+   "Unhealthy": 2,
+   "Very Unhealthy": 1,
+   "Hazardous": 23
+  },
+  "input_scale": 0.05096334218978882,
+  "input_zero_point": 14,
+  "host_int8_accuracy_vs_target_all_windows (trained on all windows)": 0.6883150419625564,
+  "max_standardization_diff_sd": 0.0,
+  "host_default_vs_reference_kernels_all_windows": {
+   "outputs_identical": 0.9452550032278889,
+   "max_abs_output_diff": 4,
+   "class_agree": 0.9989670755326017
+  },
+  "selected_default_vs_reference_outputs_identical": 242
+ }
+}
