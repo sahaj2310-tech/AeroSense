@@ -1,4 +1,5 @@
-# AeroSense — Python dependencies
+# AeroSense — Python dependencies of the original application (src/dashboard.py, src/train_model.py).
+# The re-analysis has its own pinned requirements: reanalysis/requirements.txt
 # Install with:  pip install -r requirements.txt
 
 numpy>=1.24

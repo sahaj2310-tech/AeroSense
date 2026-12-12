@@ -1,3 +1,7 @@
+# LEGACY: dashboard of the original application. It displays the firmware outputs and the predictions of the
+# models in models/, which were trained with a leaky protocol (see models/README.md). The "AQI" shown is
+# computed from the uncalibrated PM2.5-equivalent value with the pre-2024 U.S. EPA breakpoints; it is a
+# nominal indicator, not a certified AQI.
 import os
 import time
 import pickle
