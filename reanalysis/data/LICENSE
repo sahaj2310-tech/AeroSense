@@ -1,0 +1,17 @@
+Copyright (c) 2025 Sahaj Sinha
+
+The data files in this folder are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt them for any purpose, including commercially,
+provided that you give appropriate credit, provide a link to the license,
+and indicate if changes were made.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Legal code:      https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested credit: Sahaj Sinha, AeroSense sensor data,
+https://github.com/sahaj2310-tech/AeroSense
+
+Note: in Sensor_Dataset.csv only rows 1-7,864 are recorded readings; the
+other rows are oversampled (SMOTE) rows or copies (see data/README.md).

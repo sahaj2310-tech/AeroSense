@@ -522,7 +522,8 @@ def main():
                        "n_inputs": int(X.shape[1]),
                        "float_int8_agreement_all_windows": float(np.mean(pf == pq)),
                        "note": "deployment model trained on all windows; footprint compiled "
-                               "separately (firmware_footprint/), latency not measured"}
+                               "separately (firmware_footprint/); latency measured on the device separately "
+                               "(device_benchmark/, results/device_benchmark.json)"}
 
     # ---------------- figures and tables
     try:

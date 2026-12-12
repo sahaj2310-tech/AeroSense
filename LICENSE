@@ -2,6 +2,13 @@ AEROSENSE — PROPRIETARY LICENSE (VIEW-ONLY, ALL RIGHTS RESERVED)
 
 Copyright (c) 2025 Sahaj Sinha. All rights reserved.
 
+SCOPE: This license covers the repository except the folders data/ and
+reanalysis/, which are licensed openly: their data files under the Creative
+Commons Attribution 4.0 International License (data/LICENSE and
+reanalysis/data/LICENSE), and the rest of reanalysis/ (re-analysis code,
+firmware copy, results and models) under the MIT License (reanalysis/LICENSE).
+For the files in those folders, those licenses apply instead of this one.
+
 This repository, including its source code, firmware, trained machine-learning
 models, datasets, documentation, images, and all other contents (collectively,
 the "Work"), is the exclusive intellectual property of Sahaj Sinha (the "Author").
@@ -37,5 +44,5 @@ FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE
 USE OR OTHER DEALINGS IN THE WORK.
 
-This Work is NOT open source. Viewing the Work does not grant any rights beyond
+Apart from the folders named under SCOPE, this Work is NOT open source. Viewing the Work does not grant any rights beyond
 those explicitly listed above.

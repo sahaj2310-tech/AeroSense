@@ -14,7 +14,7 @@ network. All results are written to `results/`.
 | `thread_count_check.py` | Shows that XGBoost (`hist`) results depend on the thread count |
 | `data/Sensor_Dataset.csv` | Same file as `../data/Sensor_Dataset.csv` (24,269 rows; rows 1-7,864 are the recorded series) |
 | `data/raw_dataset.csv` | Original serial log of the recording (16 November 2025; 14 fields per line, no header): 7,865 readings, of which readings 2-7,865 equal rows 1-7,864 of the dataset |
-| `firmware_recording/` | Firmware version that wrote the serial log (Wi-Fi credentials replaced by placeholders); same as `../firmware/AeroSense_Recording_Firmware` |
+| `firmware_recording/` | Firmware version that wrote the serial log (Wi-Fi credentials replaced by placeholders); same code as `../firmware/AeroSense_Recording_Firmware`, only the header comment differs |
 | `firmware_footprint/` | Sketch and script that compile the int8 model with and without the TensorFlow Lite Micro interpreter to obtain its flash and RAM footprint |
 | `device_benchmark/` | On-device benchmark: `make_vectors.py` (test vectors from 256 recorded windows with host reference outputs), `tflm_benchmark/` (sketch: agreement with the host, features computed on the device, timing, arena, heap and stack), `run_benchmark.py` (compile, flash, read over serial) |
 | `results/results.json` | All results of `aerosense_reanalysis.py` |
@@ -60,8 +60,10 @@ bootstrap resamples. XGBoost (`tree_method="hist"`) builds slightly different tr
 - The int8 network (590 parameters, 3,928 bytes) took a median of 0.39 ms per inference and 0.47 ms from the raw
   60-s window to the category on the ESP32-S3 at 240 MHz, using 3,180 bytes of tensor arena.
 
-The `tinyml` entry of `results/results.json` says that latency was not measured; it was written before the on-device
-benchmark was added. The measured latency is in `results/device_benchmark.json`.
+## License
+
+Code, sketches, firmware copy, results and models in this folder: MIT ([LICENSE](LICENSE)). Data files in `data/`:
+CC BY 4.0 ([data/LICENSE](data/LICENSE)).
 
 ## Limitations
 

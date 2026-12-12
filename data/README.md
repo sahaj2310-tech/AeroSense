@@ -1,6 +1,7 @@
 # Data
 
-`Sensor_Dataset.csv` (24,269 rows, 13 sensor columns and the label `Air_Quality_Level`) is kept unchanged.
+`Sensor_Dataset.csv` (24,269 rows, 13 sensor columns and the label `Air_Quality_Level`) is kept unchanged. The data files in
+this folder are licensed under CC BY 4.0 ([LICENSE](LICENSE)).
 
 | Rows | Origin | Use |
 |---|---|---|
