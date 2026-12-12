@@ -5,6 +5,10 @@ Trains two models on the labelled air-quality dataset:
   1. XGBoost classifier  -> current air-quality level
   2. LSTM network        -> short-term air-quality forecast
 
+LEGACY: training script of the original application. It uses all rows of the dataset, including
+the oversampled rows, stratified random splits and labels computed from the inputs, so the accuracies
+it reports overstate performance on new data. For the leakage-free evaluation see reanalysis/.
+
 Run from the repository root:  python src/train_model.py
 Reads the dataset from  data/  and writes trained artifacts to  models/.
 """
