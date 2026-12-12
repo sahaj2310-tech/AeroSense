@@ -1,5 +1,5 @@
-// AeroSense recording firmware (version of 15 November 2025), unchanged except that the Wi-Fi
-// credentials were replaced by placeholders. This version wrote the serial log data/raw_dataset.csv:
+// AeroSense recording firmware (version of 15 November 2025), unchanged except for this header comment
+// and the Wi-Fi credentials (placeholders). This version wrote the serial log data/raw_dataset.csv:
 // its label function reproduces 7,864 of the 7,865 logged labels (verify_recording_firmware.py).
 // Dust conversion: k = 200 ug m-3 V-1 above a baseline that follows the signal (alpha 0.001); LED not pulsed.
 

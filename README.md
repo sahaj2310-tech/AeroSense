@@ -8,7 +8,8 @@
 [![Firmware: Arduino](https://img.shields.io/badge/Firmware-Arduino-00979D?logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![TensorFlow Lite Micro](https://img.shields.io/badge/TensorFlow%20Lite%20Micro-int8-FF6F00?logo=tensorflow&logoColor=white)](https://github.com/tensorflow/tflite-micro)
-[![License: Proprietary](https://img.shields.io/badge/License-Proprietary%20(View--Only)-red)](LICENSE)
+[![Code: MIT](https://img.shields.io/badge/Re--analysis%20code-MIT-green)](reanalysis/LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-green)](data/LICENSE)
 
 </div>
 
@@ -253,8 +254,14 @@ with a note on why each is superseded.
 
 ## License
 
-This project is released under a **proprietary, view-only license**; all rights reserved. You may view the source
-for reference only. Copying, modification, redistribution and reuse are **not permitted** without prior written
-permission. See [LICENSE](LICENSE) for full terms.
+| Part | License |
+|---|---|
+| [`data/`](data/) and [`reanalysis/data/`](reanalysis/data/) (dataset, serial log) | [CC BY 4.0](data/LICENSE) |
+| Rest of [`reanalysis/`](reanalysis/) (scripts, sketches, firmware copy, results, int8 model) | [MIT](reanalysis/LICENSE) |
+| Everything else (legacy application, other firmware, models, documents, images) | proprietary, view-only ([LICENSE](LICENSE)) |
 
-© 2025 Sahaj Sinha. All rights reserved.
+The data and the re-analysis may be copied, run, modified and redistributed under these licenses, with credit to the
+author. For the proprietary parts, copying, modification, redistribution and reuse are not permitted without prior
+written permission.
+
+© 2025–2026 Sahaj Sinha.

@@ -1397,6 +1397,6 @@
   "n_params": 590,
   "n_inputs": 24,
   "float_int8_agreement_all_windows": 0.9686249193027759,
-  "note": "deployment model trained on all windows; footprint compiled separately (firmware_footprint/), latency not measured"
+  "note": "deployment model trained on all windows; footprint compiled separately (firmware_footprint/); latency measured on the device separately (device_benchmark/, results/device_benchmark.json)"
  }
 }

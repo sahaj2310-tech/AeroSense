@@ -1,5 +1,5 @@
 // AeroSense recording firmware (version of 15 November 2025). This version recorded rows 1-7,864 of
-// data/Sensor_Dataset.csv. Unchanged except that the Wi-Fi credentials were replaced by placeholders.
+// data/Sensor_Dataset.csv. Unchanged except for this header comment and the Wi-Fi credentials (placeholders).
 // Dust conversion: 200 ug/m3 per volt above a baseline that follows the signal (alpha = 0.001 per reading);
 // the infrared LED of the dust sensor is not pulsed. PM2.5 = 0.65 x dust, PM10 = 1.35 x dust.
 
